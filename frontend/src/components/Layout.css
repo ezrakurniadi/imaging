@@ -1,0 +1,42 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-header {
+  background-color: #282c34;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.layout-header h1 {
+  margin: 0;
+}
+
+.layout-main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.layout-footer {
+  background-color: #f1f1f1;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .layout-main {
+    padding: 1rem;
+  }
+  
+  .layout-header {
+    padding: 0.5rem;
+  }
+  
+  .layout-footer {
+    padding: 0.5rem;
+  }
+}
